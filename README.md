@@ -6,9 +6,9 @@ Mid-fidelity wireframes for **InversiGuard**: a resident mobile app (iOS & Andro
 
 - **Local:** open [`index.html`](index.html) in a browser.
 - **On GitHub:** after you enable **GitHub Pages** (Settings → Pages → Deploy from branch `main`, folder `/ (root)`), the site will be available at  
-  `https://shreyave7.github.io/inversiguard/`
+  `https://shreya-v7.github.io/inversiguard/`
 
-Until Pages is on, you can still browse the file in the repo: [`index.html`](https://github.com/shreyave7/inversiguard/blob/main/index.html).
+Until Pages is on, you can still browse the file in the repo: [`index.html`](https://github.com/shreya-v7/inversiguard/blob/main/index.html).
 
 ## What’s in the wireframe
 
